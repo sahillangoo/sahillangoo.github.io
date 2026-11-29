@@ -170,11 +170,11 @@
     pointer-events: none;
   }
 
-  .site-pointer[data-enabled='true'] {
+  .site-pointer:global([data-enabled='true']) {
     display: block;
   }
 
-  .site-pointer[data-visible='true'] {
+  .site-pointer:global([data-visible='true']) {
     opacity: 1;
   }
 
@@ -200,12 +200,12 @@
     height: 0.25rem;
   }
 
-  .site-pointer[data-interactive='true'] .site-pointer__ring {
+  .site-pointer:global([data-interactive='true']) .site-pointer__ring {
     transform: scale(1.45);
     background: color-mix(in oklab, var(--color-accent) 14%, transparent);
   }
 
-  .site-pointer[data-pressed='true'] .site-pointer__ring {
+  .site-pointer:global([data-pressed='true']) .site-pointer__ring {
     transform: scale(0.84);
   }
 

@@ -18,6 +18,7 @@ trustPolicyExclude:
   - undici-types
   - chokidar
   - semver
+  - chromium-bidi@157.0.8090-0
 
 strictPeerDependencies: false
 
@@ -46,6 +47,7 @@ overrides:
   'fast-uri@': 3.1.9
   'ip-address@': 10.7.4
   'fontless>esbuild': 0.28.2
+  '@napi-rs/wasm-runtime@1.2.4>@emnapi/runtime': 1.11.3
 
 # Native/build scripts — only packages that require postinstall binaries
 onlyBuiltDependencies:
