@@ -28,8 +28,8 @@ peerDependencyRules:
     'eslint-plugin-jsx-a11y>eslint': '10'
     'eslint-plugin-astro>eslint': '9'
 
-# Supply-chain: delay freshly published packages (1 day)
-minimumReleaseAge: 1440
+# Supply-chain: delay freshly published packages (7 days)
+minimumReleaseAge: 10080
 minimumReleaseAgeStrict: true
 
 # Block exotic subdependencies for extra security
@@ -48,6 +48,13 @@ overrides:
   'ip-address@': 10.7.4
   'fontless>esbuild': 0.28.2
   '@napi-rs/wasm-runtime@1.2.4>@emnapi/runtime': 1.11.3
+  # Fixed parser and DOM dependency releases, exercised by the builds.
+  '@tailwindcss/typography>postcss-selector-parser': 6.1.6
+  domutils@<4.1.0: ^4.1.0
+  css-what@>=2.0.0 <8.1.0: ^8.1.0
+  cross-spawn@>=7.0.0 <7.1.1: ^7.1.1
+  minimatch@>=10.0.0 <11.0.22: 11.0.22
+  ws@>=8.0.0 <8.23.4: 8.23.4
 
 # Native/build scripts — only packages that require postinstall binaries
 onlyBuiltDependencies:
